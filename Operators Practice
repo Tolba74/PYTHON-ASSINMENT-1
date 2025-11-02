@@ -1,0 +1,7 @@
+# operators practice
+x=7
+y=5
+
+print ( "sum x & y = ", x+y )
+print ( " differance x & y = ", x-y )
+print ( x >= 7 and y < 10 )

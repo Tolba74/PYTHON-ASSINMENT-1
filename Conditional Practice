@@ -1,0 +1,11 @@
+# Ask the user for their GRADEE
+grade = int ( input ("Enter your grade" ) ) 
+
+if grade >= 90:
+    print ( " Excellent " )
+elif grade >= 75:
+    print ( " Very Good " )
+elif grade >= 60:
+    print ( " Good " )
+else:
+    print ( " Needs Improvement " )

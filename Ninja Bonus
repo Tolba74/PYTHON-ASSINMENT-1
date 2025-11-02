@@ -1,0 +1,8 @@
+# Create a table of names and ages with centered text
+
+print(f"{'Name':^10} | {'Age':^5}")
+print("-" * 18)
+
+print(f"{'Ahmed':^10} | {22:^5}")
+print(f"{'Sara':^10} | {20:^5}")
+print(f"{'Mohamed':^10} | {25:^5}")
